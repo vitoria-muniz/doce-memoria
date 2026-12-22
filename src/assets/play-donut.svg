@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" fill="none">
+  <defs>
+    <linearGradient id="dough" x1="39" y1="31" x2="178" y2="190" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFE7B3"/>
+      <stop offset=".38" stop-color="#F5B968"/>
+      <stop offset=".72" stop-color="#DD8743"/>
+      <stop offset="1" stop-color="#B65E35"/>
+    </linearGradient>
+    <linearGradient id="dough-rim" x1="51" y1="42" x2="164" y2="183" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF1C9"/>
+      <stop offset=".52" stop-color="#D47C43"/>
+      <stop offset="1" stop-color="#A95031"/>
+    </linearGradient>
+    <linearGradient id="frosting" x1="67" y1="29" x2="155" y2="172" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF1F8"/>
+      <stop offset=".28" stop-color="#FFA5CA"/>
+      <stop offset=".64" stop-color="#F267A1"/>
+      <stop offset="1" stop-color="#D63E7D"/>
+    </linearGradient>
+    <linearGradient id="glaze-shine" x1="66" y1="46" x2="136" y2="112" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="hole" cx="0" cy="0" r="1" gradientTransform="matrix(0 37 -37 0 110 91)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4E302D"/>
+      <stop offset=".7" stop-color="#754237"/>
+      <stop offset="1" stop-color="#B56B42"/>
+    </radialGradient>
+    <filter id="soft-depth" x="8" y="8" width="204" height="204" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="3"/>
+      <feOffset dy="4"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".28"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <g filter="url(#soft-depth)">
+    <circle cx="110" cy="108" r="91" fill="url(#dough)" stroke="#A95634" stroke-width="4"/>
+    <circle cx="110" cy="108" r="84" stroke="url(#dough-rim)" stroke-opacity=".62" stroke-width="5"/>
+    <path d="M109 28c21 0 36 9 44 24 20-2 34 12 32 29 15 9 17 26 6 39 8 18-1 35-19 40-6 18-23 27-40 20-12 15-31 16-43 4-18 10-37 3-42-15-19-3-29-19-22-37-15-13-13-32 2-43-1-18 13-31 30-30 9-21 29-31 52-31Z" fill="url(#frosting)" stroke="#D64E87" stroke-width="3.5" stroke-linejoin="round"/>
+    <path d="M60 75c5-18 19-30 36-32" stroke="url(#glaze-shine)" stroke-width="10" stroke-linecap="round"/>
+    <path d="m88 39 5 9m26-11-3 10m35 18 9 4m15 26-9 4m-3 34 8 4m-36 24 2 9m-45-7-5 8m-27-36-9 2m4-42-9-3" stroke="#FFE56A" stroke-width="5" stroke-linecap="round"/>
+    <path d="m105 35 3 8m38 18-4 8m34 34-7-2m-18 43 5 5m-51 26 1-8m-47-35 7-1m1-49-5 5" stroke="#87D9EF" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="m130 40 4 7m38 45-6 2m-21 55 4 4m-75-84 5 4" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="110" cy="108" r="34" fill="url(#hole)" stroke="#A95737" stroke-width="4"/>
+    <circle cx="110" cy="108" r="29" stroke="#3C2728" stroke-opacity=".54" stroke-width="3"/>
+    <path d="M91 84c5-6 12-9 19-9" stroke="#FFE0AE" stroke-opacity=".55" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</svg>

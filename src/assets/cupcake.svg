@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 190" fill="none">
+  <defs>
+    <linearGradient id="cup-liner" x1="46" y1="100" x2="132" y2="158" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF0D0"/>
+      <stop offset=".48" stop-color="#F6A2B8"/>
+      <stop offset="1" stop-color="#D84979"/>
+    </linearGradient>
+    <linearGradient id="cup-icing" x1="47" y1="20" x2="130" y2="96" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFD8E6"/>
+      <stop offset=".46" stop-color="#FF98BB"/>
+      <stop offset="1" stop-color="#DF4F86"/>
+    </linearGradient>
+    <linearGradient id="cup-shine" x1="46" y1="31" x2="91" y2="74" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF"/>
+      <stop offset="1" stop-color="#FFF" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="cup-shadow" x="19" y="7" width="142" height="181" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="3"/>
+      <feOffset dy="5"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".23"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <ellipse cx="90" cy="166" rx="43" ry="8" fill="#9B536D" fill-opacity=".16"/>
+  <g filter="url(#cup-shadow)">
+    <path d="M43 91h94l-12 62c-22 12-48 12-70 0L43 91Z" fill="url(#cup-liner)" stroke="#B84470" stroke-width="4" stroke-linejoin="round"/>
+    <path d="m57 98 8 53m13-53 4 58m17-58v60m17-60-4 58m17-58-8 53" stroke="#FFF4E7" stroke-opacity=".7" stroke-width="4" stroke-linecap="round"/>
+    <path d="M52 139c23 9 53 9 76 0l-2 13c-22 10-50 10-72 0l-2-13Z" fill="#FFE9E9" fill-opacity=".7"/>
+    <path d="M45 95h90" stroke="#B84470" stroke-width="4" stroke-linecap="round"/>
+    <rect x="65" y="131" width="50" height="18" rx="9" fill="#FFF4E7" stroke="#E7A1B2" stroke-width="2"/>
+    <path d="M90 14c13 0 23 9 24 22 13 0 22 10 21 22 11 3 17 12 15 23-2 10-10 16-22 16H52c-12 0-20-6-22-16-2-11 4-20 15-23-1-12 8-22 21-22 1-13 11-22 24-22Z" fill="url(#cup-icing)" stroke="#C34276" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M48 59c3-12 12-18 23-18 3-12 12-18 22-18" stroke="url(#cup-shine)" stroke-width="8" stroke-linecap="round"/>
+    <path d="m59 50 7 2m32-20 7 4m28 19-7 4M43 79l8 2m80-2 8-2" stroke="#FFE66B" stroke-width="4" stroke-linecap="round"/>
+    <path d="m81 68 7-3m27 3 6 3m-53 14 6 3m50 3 5-3" stroke="#B6E9F0" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="72" cy="88" r="2" fill="#FFF5E9"/>
+    <circle cx="105" cy="78" r="2" fill="#FFF5E9"/>
+  </g>
+</svg>

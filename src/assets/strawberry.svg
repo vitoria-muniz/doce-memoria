@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <defs>
+    <linearGradient id="berry" x1="29" y1="23" x2="91" y2="105" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF9BAF"/>
+      <stop offset=".45" stop-color="#F34E76"/>
+      <stop offset="1" stop-color="#C9255B"/>
+    </linearGradient>
+    <linearGradient id="leaf" x1="45" y1="8" x2="76" y2="41" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B9E99C"/>
+      <stop offset="1" stop-color="#4FAD73"/>
+    </linearGradient>
+    <filter id="shadow" x="8" y="8" width="104" height="108" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="2.5"/>
+      <feOffset dy="3"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".22"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <g filter="url(#shadow)">
+    <path d="M60 39c-9-13-29-12-36 1-8 15 3 35 36 66 33-31 44-51 36-66-7-13-27-14-36-1Z" fill="url(#berry)" stroke="#A91F4D" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M59 39c-13-12-31-8-38 2 10 0 14 7 21 7-2 6-9 8-16 7 7 8 18 4 26-2l8-6 8 6c8 6 19 10 26 2-7 1-14-1-16-7 7 0 11-7 21-7-7-10-25-14-38-2Z" fill="url(#leaf)" stroke="#438E64" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M57 26c-4-9 1-16 8-20 2 10-1 16-8 20Z" fill="#73C584" stroke="#438E64" stroke-width="2"/>
+    <path d="M38 57c2 15 10 25 19 33" stroke="#FFC0C8" stroke-opacity=".62" stroke-width="5" stroke-linecap="round"/>
+    <path d="m43 52 2 4m16 3 2 4m-20 9 2 4m17 5 2 4m12-26 2 4m-5 16 2 4m16-16 2 4" stroke="#FFE99A" stroke-width="2.5" stroke-linecap="round"/>
+    <ellipse cx="51" cy="68" rx="2.4" ry="3.3" fill="#6F3443"/>
+    <ellipse cx="69" cy="68" rx="2.4" ry="3.3" fill="#6F3443"/>
+    <path d="M56 77c3 4 6 4 9 0" stroke="#8E334B" stroke-width="2.5" stroke-linecap="round"/>
+    <ellipse cx="43" cy="75" rx="4" ry="2.3" fill="#FFB2BC"/>
+    <ellipse cx="77" cy="75" rx="4" ry="2.3" fill="#FFB2BC"/>
+  </g>
+</svg>

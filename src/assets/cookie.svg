@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <defs>
+    <radialGradient id="cookie" cx="0" cy="0" r="1" gradientTransform="matrix(56 58 -58 56 38 29)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFE8B6"/>
+      <stop offset=".58" stop-color="#E9B56F"/>
+      <stop offset="1" stop-color="#BD7749"/>
+    </radialGradient>
+    <mask id="cookie-bite">
+      <rect width="120" height="120" fill="#fff"/>
+      <circle cx="81" cy="25" r="13" fill="#000"/>
+      <circle cx="94" cy="32" r="11" fill="#000"/>
+      <circle cx="97" cy="46" r="12" fill="#000"/>
+    </mask>
+    <filter id="shadow" x="8" y="7" width="104" height="108" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="2.5"/>
+      <feOffset dy="3"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".24"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <g filter="url(#shadow)">
+    <circle cx="57" cy="62" r="40" fill="url(#cookie)" stroke="#9D603D" stroke-width="4" mask="url(#cookie-bite)"/>
+    <path d="M37 42c8-10 20-15 33-14" stroke="#FFF4D9" stroke-opacity=".72" stroke-width="6" stroke-linecap="round"/>
+    <path d="M42 62c2-2 5-2 7 0m16 0c2-2 5-2 7 0" stroke="#71432F" stroke-width="3" stroke-linecap="round"/>
+    <path d="M53 73c2 4 6 4 8 0" stroke="#8A4F35" stroke-width="2.8" stroke-linecap="round"/>
+    <ellipse cx="36" cy="70" rx="4" ry="2.3" fill="#E98C8C"/>
+    <ellipse cx="73" cy="70" rx="4" ry="2.3" fill="#E98C8C"/>
+    <circle cx="34" cy="48" r="5" fill="#74452F"/>
+    <circle cx="53" cy="37" r="5" fill="#74452F"/>
+    <circle cx="61" cy="55" r="5" fill="#74452F"/>
+    <circle cx="81" cy="63" r="5" fill="#74452F"/>
+    <circle cx="43" cy="84" r="5" fill="#74452F"/>
+    <circle cx="70" cy="87" r="5" fill="#74452F"/>
+    <circle cx="51" cy="96" r="4" fill="#74452F"/>
+  </g>
+</svg>

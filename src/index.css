@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Baloo+2:wght@700;800&family=Coiny&family=DM+Sans:wght@400;500;600;700;800;900&family=Fredoka:wght@500;600;700&family=Lilita+One&family=Nunito:wght@400;500;600;700;800;900&display=swap');
+
+:root {
+  font-family: 'DM Sans', 'Segoe UI', sans-serif;
+  color: #806b70;
+  background: #fff7f7;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+  --sans: 'DM Sans', 'Segoe UI', sans-serif;
+  --heading: 'Nunito', 'Trebuchet MS', sans-serif;
+  --home-heading: 'Fredoka', 'Trebuchet MS', sans-serif;
+  --home-copy: 'Nunito', 'Trebuchet MS', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  min-height: 100%;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+button {
+  font: inherit;
+}
+
+button:focus-visible {
+  outline: 3px solid #d87f91;
+  outline-offset: 3px;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+::selection {
+  color: #804b58;
+  background: #f7dce0;
+}
