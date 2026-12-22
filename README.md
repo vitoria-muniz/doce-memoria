@@ -1,16 +1,61 @@
-# React + Vite
+﻿# Doce Memória
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Um jogo de memória de cartas feito para praticar e testar os conhecimentos da criadora em desenvolvimento web.
 
-Currently, two official plugins are available:
+Repositório: [github.com/vitoria-muniz/doce-memoria](https://github.com/vitoria-muniz/doce-memoria)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Tecnologias
 
-## React Compiler
+- React
+- Vite
+- HTML
+- CSS
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Como executar
 
-## Expanding the Oxlint configuration
+```bash
+npm install
+npm run dev
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+Para gerar a versão de produção:
+
+```bash
+npm run build
+```
+
+## Criadora
+
+- GitHub: [@vitoria-muniz](https://github.com/vitoria-muniz)
+
+---
+
+# Doce Memória (Sweet Memory)
+
+A card-matching memory game created as a way for its creator to practice and test her web development skills.
+
+Repository: [github.com/vitoria-muniz/doce-memoria](https://github.com/vitoria-muniz/doce-memoria)
+
+## Technologies
+
+- React
+- Vite
+- HTML
+- CSS
+
+## Run locally
+
+```bash
+npm install
+npm run dev
+```
+
+To create a production build:
+
+```bash
+npm run build
+```
+
+## Creator
+
+- GitHub: [@vitoria-muniz](https://github.com/vitoria-muniz)
